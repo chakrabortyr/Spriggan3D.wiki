@@ -1,4 +1,4 @@
 # Spriggan3D Wiki
-_Development Roadmap + Ideating. _
+Development Roadmap + Ideating.
 
 
